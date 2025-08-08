@@ -8,6 +8,8 @@
 .buildlog/
 .history
 .svn/
+.swiftpm/
+migrate_working_dir/
 
 # Flutter/Dart
 .dart_tool/
